@@ -35,4 +35,5 @@ summary(linear_relationship)
 # box plot
 boxplot(data$reviews ~ data$spin_off_status)
 
-# contingency table between reviews and spin off status
+# histogram of residuals
+hist(residuals(linear_relationship))
